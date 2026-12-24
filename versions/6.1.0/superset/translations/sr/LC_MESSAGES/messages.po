@@ -6089,9 +6089,8 @@ msgstr "Колоне описа"
 msgid "Description text that shows up below your Big Number"
 msgstr "Текст описа који се приказује испод вашег Великог броја"
 
-# Seeded from apache/superset@ad1abef52ee4 (reviewed upstream)
 msgid "Deselect all"
-msgstr "Поништи избор свих"
+msgstr "Поништи избор"
 
 # Seeded from apache/superset@ad1abef52ee4 (reviewed upstream)
 msgid "Design with"
@@ -7124,9 +7123,8 @@ msgstr "Унесите назив упозорења"
 msgid "Enter duration in seconds"
 msgstr "Унесите трајање у секундама"
 
-# Seeded from apache/superset@ad1abef52ee4 (reviewed upstream)
 msgid "Enter fullscreen"
-msgstr "Уђи у режим целог екрана"
+msgstr "Прикажи преко целог екрана"
 
 # Seeded from apache/superset@ad1abef52ee4 (reviewed upstream)
 msgid "Enter minimum and maximum values for the range filter"
@@ -9156,9 +9154,8 @@ msgstr "Неважећи ID-ови картица: %s(tab_ids)"
 msgid "Invalid username or password"
 msgstr "Неисправно корисничко име или лозинка"
 
-# Seeded from apache/superset@ad1abef52ee4 (reviewed upstream)
 msgid "Inverse selection"
-msgstr "Инвертуј избор"
+msgstr "Обрни избор"
 
 # Seeded from apache/superset@ad1abef52ee4 (reviewed upstream)
 msgid "Invert current page"
